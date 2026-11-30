@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Business English: Presentation Assessment</title>
+  <style>
+    :root {
+      --surface: #FAF7F2;
+      --ink: #1F1B16;
+      --ink-2: #6B6258;
+      --rule: #E6DFD5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--surface);
+      color: var(--ink);
+    }
+    main { max-width: 880px; margin: 0 auto; padding: 72px 24px; }
+    .kicker {
+      margin: 0 0 12px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-2);
+    }
+    h1 { margin: 0 0 12px; font-size: 40px; line-height: 1.15; letter-spacing: -0.015em; }
+    .lead { margin: 0 0 40px; font-size: 18px; color: var(--ink-2); }
+    .decks { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    a.deck {
+      display: block;
+      padding: 28px;
+      border: 1px solid var(--rule);
+      border-top: 6px solid var(--accent);
+      border-radius: 16px;
+      background: #FFFFFF;
+      color: inherit;
+      text-decoration: none;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    a.deck:hover, a.deck:focus-visible { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08); }
+    .deck .topic { font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-ink); }
+    .deck h2 { margin: 8px 0 6px; font-size: 24px; }
+    .deck p { margin: 0; font-size: 16px; color: var(--ink-2); }
+    .sunrise { --accent: #B4561E; --accent-ink: #8E3F12; }
+    .aquapal { --accent: #0088A3; --accent-ink: #006A80; }
+    .keys { margin-top: 40px; font-size: 15px; line-height: 2; color: var(--ink-2); }
+    kbd {
+      padding: 2px 8px;
+      border: 1px solid var(--rule);
+      border-bottom-width: 2px;
+      border-radius: 6px;
+      background: #FFFFFF;
+      font-family: inherit;
+      font-size: 13px;
+      color: var(--ink);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="kicker">Business English · Presentation Assessment</p>
+    <h1>Choose a presentation</h1>
+    <p class="lead">Two 5-minute presentations. Pick one to present.</p>
+
+    <div class="decks">
+      <a class="deck sunrise" href="topic-1.html">
+        <span class="topic">Topic 1</span>
+        <h2>Sunrise Coffee</h2>
+        <p>Our Company: Achievements and Challenges</p>
+      </a>
+      <a class="deck aquapal" href="topic-2.html">
+        <span class="topic">Topic 2</span>
+        <h2>AquaPal</h2>
+        <p>A New Product: Success or Failure?</p>
+      </a>
+    </div>
+
+    <p class="keys">
+      <kbd>→</kbd> or <kbd>Space</kbd> next slide ·
+      <kbd>S</kbd> speaker notes ·
+      <kbd>F</kbd> full screen ·
+      <kbd>Esc</kbd> all slides
+    </p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" role="img" aria-labelledby="title desc">
+  <title id="title">Sunrise Coffee revenue, 2024–2026</title>
+  <desc id="desc">Revenue was $1.2 million in 2024, $1.8 million in 2025 and $2.4 million in 2026.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+    .tick { fill: #6B6258; font-size: 18px; font-variant-numeric: tabular-nums; }
+    .cat { fill: #6B6258; font-size: 20px; }
+    .val { fill: #1F1B16; font-size: 24px; font-weight: 600; }
+    .grid { stroke: #E6DFD5; stroke-width: 1; }
+    .base { stroke: #CFC6B8; stroke-width: 1; }
+    .bar { fill: #B4561E; }
+  </style>
+
+  <!-- Gridlines ($1M, $2M, $3M) and baseline ($0) -->
+  <line class="grid" x1="80" y1="223.3" x2="880" y2="223.3"/>
+  <line class="grid" x1="80" y1="126.7" x2="880" y2="126.7"/>
+  <line class="grid" x1="80" y1="30" x2="880" y2="30"/>
+  <line class="base" x1="80" y1="320" x2="880" y2="320"/>
+
+  <!-- Y-axis labels -->
+  <text class="tick" x="68" y="326" text-anchor="end">$0</text>
+  <text class="tick" x="68" y="229" text-anchor="end">$1M</text>
+  <text class="tick" x="68" y="133" text-anchor="end">$2M</text>
+  <text class="tick" x="68" y="36" text-anchor="end">$3M</text>
+
+  <!-- Columns: rounded top, square at the baseline -->
+  <path class="bar" d="M197,320 V208 Q197,204 201,204 H225 Q229,204 229,208 V320 Z"/>
+  <path class="bar" d="M464,320 V150 Q464,146 468,146 H492 Q496,146 496,150 V320 Z"/>
+  <path class="bar" d="M731,320 V92 Q731,88 735,88 H759 Q763,88 763,92 V320 Z"/>
+
+  <!-- Values on the caps -->
+  <text class="val" x="213" y="190" text-anchor="middle">$1.2M</text>
+  <text class="val" x="480" y="132" text-anchor="middle">$1.8M</text>
+  <text class="val" x="747" y="74" text-anchor="middle">$2.4M</text>
+
+  <!-- Years -->
+  <text class="cat" x="213" y="350" text-anchor="middle">2024</text>
+  <text class="cat" x="480" y="350" text-anchor="middle">2025</text>
+  <text class="cat" x="747" y="350" text-anchor="middle">2026</text>
+</svg>

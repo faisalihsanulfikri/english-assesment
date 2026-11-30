@@ -1,0 +1,299 @@
+/* ==========================================================
+   Shared slide theme for both decks (reveal.js 5).
+   Each deck picks its colours with <html data-deck="...">.
+   ========================================================== */
+
+/* Topic 1: Sunrise Coffee (default) */
+:root {
+  --surface: #FAF7F2;
+  --card: #FFFFFF;
+  --ink: #1F1B16;
+  --ink-2: #6B6258;
+  --rule: #E6DFD5;
+  --accent: #B4561E;
+  --accent-ink: #8E3F12;
+  --accent-soft: #F4E6DA;
+  --good: #1E7B3C;
+  --bad: #B3261E;
+
+  --r-background-color: var(--surface);
+  --r-main-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --r-main-font-size: 30px;
+  --r-main-color: var(--ink);
+  --r-heading-font: var(--r-main-font);
+  --r-heading-color: var(--ink);
+  --r-heading-font-weight: 700;
+  --r-heading-text-transform: none;
+  --r-heading-letter-spacing: -0.015em;
+  --r-heading-line-height: 1.15;
+  --r-heading-margin: 0 0 28px 0;
+  --r-heading1-size: 2.6em;
+  --r-heading2-size: 1.7em;
+  --r-heading3-size: 1.05em;
+  --r-block-margin: 20px;
+  --r-link-color: var(--accent-ink);
+  --r-link-color-hover: var(--accent);
+  --r-selection-background-color: var(--accent-soft);
+  --r-selection-color: var(--ink);
+}
+
+/* Topic 2: AquaPal */
+:root[data-deck="aquapal"] {
+  --surface: #F6FAFA;
+  --ink: #14212A;
+  --ink-2: #5B6B73;
+  --rule: #DCE6E8;
+  --accent: #0088A3;
+  --accent-ink: #006A80;
+  --accent-soft: #DDF0F4;
+}
+
+/* ---------- Base layout ---------- */
+
+.reveal .slides { text-align: left; }
+.reveal .slides section { padding: 0 8px; }
+
+.reveal p { line-height: 1.4; }
+
+.reveal .kicker {
+  margin: 0 0 14px;
+  font-size: 0.55em;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-ink);
+}
+
+/* Bullet lists: small accent squares instead of dots */
+.reveal ul {
+  display: block;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.reveal ul li {
+  position: relative;
+  margin: 0.45em 0;
+  padding-left: 1.1em;
+  line-height: 1.35;
+}
+.reveal ul li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.48em;
+  width: 0.42em;
+  height: 0.42em;
+  border-radius: 3px;
+  background: var(--accent);
+}
+
+/* Charts (markdown images) */
+.reveal section img {
+  display: block;
+  width: 100%;
+  max-height: 480px;
+  margin: 8px 0 0;
+  object-fit: contain;
+  border: 0;
+  box-shadow: none;
+  background: none;
+}
+
+/* ---------- Title, hook and thank-you slides ---------- */
+
+.reveal .title-slide .bar {
+  width: 120px;
+  height: 10px;
+  margin-bottom: 36px;
+  border-radius: 5px;
+  background: var(--accent);
+}
+.reveal .title-slide h1 { margin: 0 0 12px; }
+.reveal .title-slide h2 {
+  margin: 0 0 48px;
+  font-weight: 500;
+  color: var(--ink-2);
+}
+.reveal .title-slide .byline {
+  font-size: 0.75em;
+  font-weight: 600;
+}
+
+.reveal .hook h1,
+.reveal .hook h2,
+.reveal .hook p { color: #FFFFFF; }
+.reveal .hook h1 { font-size: 2.3em; max-width: 1000px; }
+.reveal .hook h2 { font-weight: 500; }
+.reveal .hook .kicker { color: rgba(255, 255, 255, 0.85); }
+
+/* ---------- Numbered lists (agenda, recommendations) ---------- */
+
+.reveal .numbered ol {
+  display: block;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: item;
+}
+.reveal .numbered ol li {
+  counter-increment: item;
+  position: relative;
+  padding: 22px 0 22px 84px;
+  border-bottom: 1px solid var(--rule);
+}
+.reveal .numbered ol li:last-child { border-bottom: 0; }
+.reveal .numbered ol li::before {
+  content: counter(item);
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  font-weight: 700;
+  font-size: 0.8em;
+}
+
+/* ---------- Stat tiles ---------- */
+
+.reveal .stats {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: 24px;
+  margin: 8px 0 32px;
+}
+.reveal .stat {
+  padding: 26px 28px 24px;
+  border: 1px solid var(--rule);
+  border-top: 6px solid var(--accent);
+  border-radius: 14px;
+  background: var(--card);
+}
+.reveal .stat.good { border-top-color: var(--good); }
+.reveal .stat.bad { border-top-color: var(--bad); }
+.reveal .stat .label {
+  display: block;
+  font-size: 0.6em;
+  font-weight: 600;
+  color: var(--ink-2);
+}
+.reveal .stat .value {
+  display: block;
+  margin: 10px 0 6px;
+  font-size: 1.5em;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+.reveal .stat .value.text {
+  font-size: 1.05em;
+  line-height: 1.5;
+  white-space: normal;
+}
+.reveal .stat .value .arrow {
+  color: var(--accent);
+  font-weight: 500;
+}
+.reveal .stat .note {
+  display: block;
+  font-size: 0.6em;
+  color: var(--ink-2);
+}
+
+/* ---------- Two columns (good news / bad news) ---------- */
+
+.reveal .cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: start;
+}
+.reveal .cols h3 {
+  margin: 0 0 12px;
+  color: var(--accent-ink);
+}
+.reveal .col {
+  padding: 24px 28px 18px;
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  background: var(--card);
+}
+.reveal .col li { font-size: 0.9em; }
+.reveal .col.good { border-top: 6px solid var(--good); }
+.reveal .col.bad { border-top: 6px solid var(--bad); }
+.reveal .col.good h3 { color: var(--good); }
+.reveal .col.bad h3 { color: var(--bad); }
+.reveal .col.good h3::before { content: "✓  "; }
+.reveal .col.bad h3::before { content: "!  "; }
+.reveal .col.good li::before { background: var(--good); }
+.reveal .col.bad li::before { background: var(--bad); }
+
+/* ---------- Survey meters ---------- */
+
+.reveal .meters { margin-top: 12px; }
+.reveal .meter {
+  display: grid;
+  grid-template-columns: 420px 1fr 100px;
+  align-items: center;
+  gap: 24px;
+  margin: 30px 0;
+}
+.reveal .meter-label { font-size: 0.85em; }
+.reveal .meter-track {
+  display: block;
+  height: 22px;
+  border-radius: 4px;
+  background: var(--accent-soft);
+}
+.reveal .meter-fill {
+  display: block;
+  height: 100%;
+  border-radius: 4px;
+  background: var(--accent);
+}
+.reveal .meter-value {
+  font-size: 1.1em;
+  font-weight: 700;
+  text-align: right;
+}
+
+/* ---------- Statement and goal ---------- */
+
+.reveal .statement .big {
+  max-width: 1000px;
+  margin: 8px 0 0;
+  font-size: 1.9em;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+}
+.reveal .statement .accent { color: var(--accent-ink); }
+
+.reveal .goal {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 14px 24px;
+  border-radius: 12px;
+  background: var(--accent-soft);
+  font-size: 0.85em;
+}
+
+/* ---------- reveal.js chrome ---------- */
+
+/* Slide number bottom-left, so it doesn't sit under the arrows */
+.reveal .slide-number {
+  right: auto;
+  left: 16px;
+  bottom: 12px;
+  background: transparent;
+  color: var(--ink-2);
+  font-size: 14px;
+}
