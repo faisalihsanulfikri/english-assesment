@@ -39,11 +39,15 @@
 ## 1. Introduction (WISE)
 
 - **Attention grabber (rhetorical question):**
-  "How many videos have you watched on your phone today? Every one of them was created by someone. For more than a hundred brands, that someone is UNICAN."
-- **W – Welcome:** "Good morning, everyone, and thank you for coming."
-- **I – Introduce yourself:** "My name is ___, and I'm a co-founder and the Creative Director of UNICAN Inc."
-- **S – State the topic:** "Today I'd like to talk about our company's achievements and challenges over the last three years."
-- **E – Explain the structure:** "My presentation has three parts. First, I'll give you a short introduction to the company. Then, I'll show you our numbers and share some good news and some bad news. Finally, I'll talk about our plans for the future."
+- "How many videos have you watched on your phone today? Every one of them was created by someone. For more than a hundred brands, that someone is UNICAN."
+- **W – Welcome:** 
+- "Good morning, everyone, and thank you for coming."
+- **I – Introduce yourself:** 
+- "My name is Faisal Ihsanul Fikri, and I'm a co-founder and the Creative Director of UNICAN Inc."
+- **S – State the topic:** 
+- "Today I'd like to talk about our company's achievements and challenges over the last three years."
+- **E – Explain the structure:** 
+- "My presentation has three parts. First, I'll give you a short introduction to the company. Then, I'll show you our numbers and share some good news and some bad news. Finally, I'll talk about our plans for the future."
 
 ---
 

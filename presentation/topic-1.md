@@ -17,7 +17,7 @@ How many videos have you watched on your phone today? Every one of them was crea
 
 ## Achievements and Challenges
 
-<p class="byline">[Your Name] · Co-founder &amp; Creative Director</p>
+<p class="byline">Faisal Ihsanul Fikri · Co-founder &amp; Creative Director</p>
 
 Note:
 (W) Good morning, everyone, and thank you for coming.
