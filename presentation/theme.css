@@ -1,18 +1,17 @@
 /* ==========================================================
-   Shared slide theme for both decks (reveal.js 5).
-   Each deck picks its colours with <html data-deck="...">.
+   Slide theme for the UNICAN deck (reveal.js 5).
    ========================================================== */
 
-/* Topic 1: Sunrise Coffee (default) */
+/* Topic 1: UNICAN Inc. (default) */
 :root {
-  --surface: #FAF7F2;
+  --surface: #F8F7FC;
   --card: #FFFFFF;
-  --ink: #1F1B16;
-  --ink-2: #6B6258;
-  --rule: #E6DFD5;
-  --accent: #B4561E;
-  --accent-ink: #8E3F12;
-  --accent-soft: #F4E6DA;
+  --ink: #1C1A2B;
+  --ink-2: #625E73;
+  --rule: #E4E1EE;
+  --accent: #6A4CE2;
+  --accent-ink: #4B30B8;
+  --accent-soft: #ECE8FC;
   --good: #1E7B3C;
   --bad: #B3261E;
 
@@ -35,17 +34,6 @@
   --r-link-color-hover: var(--accent);
   --r-selection-background-color: var(--accent-soft);
   --r-selection-color: var(--ink);
-}
-
-/* Topic 2: AquaPal */
-:root[data-deck="aquapal"] {
-  --surface: #F6FAFA;
-  --ink: #14212A;
-  --ink-2: #5B6B73;
-  --rule: #DCE6E8;
-  --accent: #0088A3;
-  --accent-ink: #006A80;
-  --accent-soft: #DDF0F4;
 }
 
 /* ---------- Base layout ---------- */
@@ -235,56 +223,6 @@
 .reveal .col.bad h3::before { content: "!  "; }
 .reveal .col.good li::before { background: var(--good); }
 .reveal .col.bad li::before { background: var(--bad); }
-
-/* ---------- Survey meters ---------- */
-
-.reveal .meters { margin-top: 12px; }
-.reveal .meter {
-  display: grid;
-  grid-template-columns: 420px 1fr 100px;
-  align-items: center;
-  gap: 24px;
-  margin: 30px 0;
-}
-.reveal .meter-label { font-size: 0.85em; }
-.reveal .meter-track {
-  display: block;
-  height: 22px;
-  border-radius: 4px;
-  background: var(--accent-soft);
-}
-.reveal .meter-fill {
-  display: block;
-  height: 100%;
-  border-radius: 4px;
-  background: var(--accent);
-}
-.reveal .meter-value {
-  font-size: 1.1em;
-  font-weight: 700;
-  text-align: right;
-}
-
-/* ---------- Statement and goal ---------- */
-
-.reveal .statement .big {
-  max-width: 1000px;
-  margin: 8px 0 0;
-  font-size: 1.9em;
-  font-weight: 700;
-  line-height: 1.2;
-  letter-spacing: -0.015em;
-}
-.reveal .statement .accent { color: var(--accent-ink); }
-
-.reveal .goal {
-  display: inline-block;
-  margin-top: 28px;
-  padding: 14px 24px;
-  border-radius: 12px;
-  background: var(--accent-soft);
-  font-size: 0.85em;
-}
 
 /* ---------- reveal.js chrome ---------- */
 

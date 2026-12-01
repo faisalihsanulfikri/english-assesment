@@ -1,4 +1,4 @@
-// Shared reveal.js settings for both decks.
+// reveal.js settings for the deck.
 Reveal.initialize({
   hash: true,              // each slide gets its own URL (#/3)
   width: 1280,             // 16:9 slides

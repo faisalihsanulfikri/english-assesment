@@ -1,6 +1,7 @@
 # Topic 1: Our Company – Achievements and Challenges
 
-**Company:** Sunrise Coffee (imaginary coffee shop chain)
+**Company:** UNICAN Inc. (imaginary creative company that makes content for brands)
+**The name:** **UNI** = universal · **CAN** = can do anything
 **Length:** about 5 minutes
 
 | Part | Time |
@@ -11,23 +12,26 @@
 
 ---
 
-## Key facts (invented – put these on your slides)
+## Key facts (invented – these are on the slides)
 
 | | 2024 | 2025 | 2026 |
 |---|---|---|---|
-| Coffee shops | 5 | 8 | 12 |
-| Employees | 60 | 95 | 150 |
-| Revenue | $1.2 million | $1.8 million | $2.4 million |
-| Profit | $180,000 | $270,000 | $264,000 |
-| Profit margin | 15% | 15% | 11% |
-| Customers per month | 30,000 | 50,000 | 75,000 |
-| App users | – | 15,000 | 40,000 |
+| Clients | 25 | 60 | 110 |
+| Employees | 15 | 35 | 60 |
+| Content pieces per month | 2,000 | 5,000 | 12,000 |
+| Revenue | $800,000 | $1.5 million | $2.4 million |
+| Profit | $144,000 | $270,000 | $288,000 |
+| Profit margin | 18% | 18% | 12% |
+| Countries with clients | 1 | 2 | 5 |
+
+**Other facts:** founded in 2021 by three friends · biggest campaign this year: 10 million views · award: "Best Content Agency" (Creative Industry Awards 2026)
 
 **How to say the numbers**
-- $1.2 million → "one point two million dollars"
-- $264,000 → "two hundred and sixty-four thousand dollars"
-- 75,000 → "seventy-five thousand"
-- 15% → "fifteen percent"
+- $800,000 → "eight hundred thousand dollars"
+- $2.4 million → "two point four million dollars"
+- 12,000 → "twelve thousand"
+- 10 million → "ten million"
+- 18% → "eighteen percent"
 - 2026 → "twenty twenty-six"
 
 ---
@@ -35,9 +39,9 @@
 ## 1. Introduction (WISE)
 
 - **Attention grabber (rhetorical question):**
-  "How many cups of coffee have you had this week? For thousands of people in our city, at least one of those cups came from Sunrise Coffee."
+  "How many videos have you watched on your phone today? Every one of them was created by someone. For more than a hundred brands, that someone is UNICAN."
 - **W – Welcome:** "Good morning, everyone, and thank you for coming."
-- **I – Introduce yourself:** "My name is ___, and I'm the Operations Manager at Sunrise Coffee."
+- **I – Introduce yourself:** "My name is ___, and I'm a co-founder and the Creative Director of UNICAN Inc."
 - **S – State the topic:** "Today I'd like to talk about our company's achievements and challenges over the last three years."
 - **E – Explain the structure:** "My presentation has three parts. First, I'll give you a short introduction to the company. Then, I'll show you our numbers and share some good news and some bad news. Finally, I'll talk about our plans for the future."
 
@@ -46,44 +50,54 @@
 ## 2. Main points
 
 ### Point 1: About the company
-- Started in 2020 as **one small coffee shop**; today: **12 shops, 150 employees**
-- Products: coffee, tea and fresh pastries
-- Customers can order ahead with our **mobile app**
-- Target customers: office workers and students
 
-> "Sunrise Coffee started in 2020 as one small coffee shop. Today we have twelve shops and a hundred and fifty employees. We sell coffee, tea and fresh pastries. **Furthermore**, customers can order ahead using our mobile app."
+**Our name**
+- **UNI** = universal: we make content for any brand, in any country
+- **CAN** = can do anything: posts, videos, articles and designs
+
+> "First, let me tell you where our name comes from. UNICAN comes from two ideas. **UNI** means universal: we make content for any brand, in any country. **CAN** means we can do anything: social media posts, videos, articles or designs."
+
+**What we do**
+- Founded in **2021** by three friends; today: **110 clients, 60 employees**
+- We create social media posts, short videos, articles and designs
+- We combine **creative people with AI tools** to work faster
+- Our clients: brands and small businesses
+
+> "We started UNICAN in 2021. There were only three of us: a writer, a designer and a video editor. Today we have a hundred and ten clients and sixty employees. We create social media posts, short videos, articles and designs. **Furthermore**, we combine creative people with AI tools, so we can work faster."
 
 ### Point 2: Our numbers
 **Signpost:** "**Let's move on to** our numbers."
 
-- Revenue **doubled** in three years
-  > "As you can see on this chart, our revenue has **doubled**. It **rose sharply** from 1.2 million dollars in 2024 to 2.4 million dollars in 2026."
-- Shops and staff **grew**
-  > "The number of shops **grew considerably**, from five to twelve. **In addition**, our team **expanded** from sixty to a hundred and fifty people."
-- Customers **climbed**
-  > "Monthly customers **climbed** from thirty thousand to seventy-five thousand."
+- Revenue **tripled**
+  > "As you can see on this chart, our revenue has **tripled**. It **rose sharply** from eight hundred thousand dollars in 2024 to 2.4 million dollars in 2026."
+- Clients and staff **grew**
+  > "The number of clients **grew considerably**, from twenty-five to a hundred and ten. **In addition**, our team **expanded** from fifteen to sixty people."
+- Content **climbed**
+  > "Every month, we now create twelve thousand pieces of content. That number has **climbed** from just two thousand in 2024."
 
 ### Point 3: Good news
 **Signpost:** "**Now I'd like to share** some good news."
 
-- App users **rose sharply**, from 15,000 to 40,000
-  > "**I'm happy to announce that** our app users **rose sharply** this year, from fifteen thousand to forty thousand."
-- We opened 5 new shops this year
-  > "**On the positive side**, we opened five new shops this year, and they are already making a profit."
+- A campaign reached **10 million views**
+  > "**I'm happy to announce that** a video campaign we made for one of our clients reached ten million views. It's our most successful campaign ever."
+- Clients in **5 countries**
+  > "**On the positive side**, we now have clients in five countries, up from just one in 2024. So the UNI in our name really means universal now."
 - We won an award
-  > "**I'm pleased to say that** we won 'Best Local Café' at this year's City Business Awards."
+  > "**I'm pleased to say that** we won 'Best Content Agency' at this year's Creative Industry Awards."
 
 ### Point 4: Bad news (challenges)
 **Signpost:** "**However**, it hasn't all been easy. **Let's now turn to** our challenges."
 
-- Coffee bean prices **went up** by 35%
-  > "**Unfortunately**, the price of coffee beans **went up** by thirty-five percent this year."
-- Profit margin **dropped**; profit **remained stable**
-  > "As a result, our profit margin **dropped** from fifteen percent to eleven percent. **Although** our revenue increased, our profit **remained stable** at around two hundred and sixty-five thousand dollars."
-- We closed one shop
-  > "**I'm afraid that** we also had to close our shop in the city centre in March, because the rent was too high."
+- Free AI tools pushed prices **down**
+  > "**Unfortunately**, many companies now use free AI tools to make simple posts. Because of this, we had to cut our prices for basic content by twenty percent."
+- Costs **went up**
+  > "At the same time, our costs for software and AI tools **went up** by forty percent."
+- Profit margin **dropped**; profit **rose only slightly**
+  > "As a result, our profit margin **dropped** from eighteen percent to twelve percent. **Although** our revenue grew a lot, our profit only **rose slightly**, from two hundred and seventy thousand to two hundred and eighty-eight thousand dollars."
+- We lost our biggest client
+  > "**I'm afraid that** we also lost our biggest client in June. They decided to make their content themselves."
 - Softener
-  > "**Don't worry, there is some good news:** all the staff from that shop moved to our new shops."
+  > "**Don't worry, there is some good news:** in the next three months, we won fifteen new clients."
 
 ---
 
@@ -92,25 +106,30 @@
 **Signpost:** "That brings me to the end of my presentation. Let me summarise."
 
 - **Summary:**
-  > "**To sum up**, Sunrise Coffee has grown quickly. Our revenue has doubled, and we now have twelve shops. **However**, higher coffee prices have reduced our profit margin."
+  > "**To sum up**, UNICAN has grown fast. Our revenue has tripled, and we now have a hundred and ten clients in five countries. **However**, cheaper AI tools and higher costs have reduced our profit margin."
 - **Future expectations:**
-  > "Next year, we plan to open three more shops. We will also buy beans directly from local farmers to cut our costs. We expect revenue to **increase steadily** to 3 million dollars, and our profit margin to **recover** to fourteen percent."
+  > "Next year, we will focus on premium content, like brand videos and big campaigns, which are hard to make with AI tools alone. We will also launch UNICAN Plus, a monthly content package for small businesses. We expect our clients to **increase steadily** to a hundred and fifty, our revenue to reach 3.2 million dollars, and our profit margin to **recover** to sixteen percent."
 - **Final comment:**
-  > "We believe the best is still to come for Sunrise Coffee."
+  > "With creative people and smart tools, we believe UNICAN really can do anything."
 - **Close:**
   > "Thank you for listening. Are there any questions?"
 
 ---
 
-## Suggested slides
+## Slides (in presentation/topic-1.md)
 
-1. Title: *Sunrise Coffee: Achievements and Challenges*, with your name
-2. About Sunrise Coffee (photo and 3 key facts)
-3. Line chart: revenue and profit, 2024–2026
-4. Bar chart: shops, employees and customers
-5. Good news and bad news (two columns)
-6. Summary and plans for next year
-7. Thank you / Questions?
+1. Hook question
+2. Title: *UNICAN Inc.: Achievements and Challenges*, with your name
+3. Today's plan (three parts)
+4. What does UNICAN mean? (UNI / CAN)
+5. What we do (founded, clients, employees)
+6. Bar chart: revenue 2024–2026
+7. We grew in every area (clients, employees, content)
+8. Good news
+9. Challenges
+10. Summary: achievements and challenges
+11. Plans for 2027
+12. Thank you / Questions?
 
 ## If you present with a partner
 
@@ -127,7 +146,7 @@
 | Signposting | Let's move on to… / Let's now turn to… / That brings me to the end… |
 | Adding information | Furthermore / In addition |
 | Contrast | However / Although |
-| Trend words | doubled, rose sharply, grew considerably, expanded, climbed, went up, dropped, remained stable, increase steadily, recover |
+| Trend words | tripled, rose sharply, grew considerably, expanded, climbed, went up, dropped, rose slightly, increase steadily, recover |
 | Good news | I'm happy to announce that… / On the positive side… / I'm pleased to say that… |
 | Bad news | Unfortunately… / I'm afraid that… / Don't worry, there is some good news… |
 | Conclusion | Summary, future expectations, final comment |
